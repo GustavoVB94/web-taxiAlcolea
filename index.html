@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taxi Alcolea de Cinca | Servicio Local y Larga Distancia</title>
+  <meta name="description" content="Taxi Alcolea de Cinca. Servicio profesional de taxi en Huesca para corta y larga distancia, aeropuertos y aseguradoras MAPFRE.">
+  <meta name="keywords" content="Taxi Alcolea de Cinca, taxi Huesca, taxi larga distancia, taxi MAPFRE, taxi aeropuerto">
+  <meta name="author" content="Isaac Giménez">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#0f172a'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+  <!-- Botones flotantes -->
+  <a href="tel:+34600000000" class="fixed bottom-24 right-4 bg-blue-600 text-white px-4 py-3 rounded-full shadow-lg z-50">Llamar</a>
+  <a href="https://wa.me/34600000000" target="_blank" class="fixed bottom-4 right-4 bg-green-600 text-white px-4 py-3 rounded-full shadow-lg z-50">WhatsApp</a>
+
+  <!-- Navbar -->
+  <header class="bg-white shadow fixed w-full z-50">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="text-xl font-bold">Taxi Alcolea de Cinca</h1>
+      <nav class="hidden md:flex space-x-6">
+        <a href="#servicios" class="hover:text-blue-600">Servicios</a>
+        <a href="#larga-distancia" class="hover:text-blue-600">Larga Distancia</a>
+        <a href="#contacto" class="hover:text-blue-600">Contacto</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden text-2xl">☰</button>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-t">
+      <a href="#servicios" class="block px-4 py-2">Servicios</a>
+      <a href="#larga-distancia" class="block px-4 py-2">Larga Distancia</a>
+      <a href="#contacto" class="block px-4 py-2">Contacto</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="pt-32 pb-20 bg-gradient-to-r from-slate-900 to-slate-700 text-white fade-section">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <h2 class="text-4xl md:text-5xl font-bold mb-6">Servicio Profesional de Taxi</h2>
+      <p class="text-lg max-w-2xl mx-auto mb-8">
+        Taxi profesional en Alcolea de Cinca (Huesca). Traslados rápidos, seguros y cómodos las 24 horas.
+        Viajes locales, nacionales e internacionales con conductor experimentado.
+      </p>
+      <a href="#contacto" class="bg-blue-600 hover:bg-blue-700 px-8 py-3 rounded-xl font-semibold">
+        Solicitar Servicio
+      </a>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section id="servicios" class="py-20 fade-section">
+    <div class="max-w-7xl mx-auto px-4">
+      <h3 class="text-3xl font-bold text-center mb-12">Servicios de Taxi Profesionales</h3>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-2xl shadow p-6 text-center">
+          <h4 class="text-xl font-semibold mb-4">Corta Distancia</h4>
+          <p>Traslados locales y comerciales rápidos y eficientes.</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow p-6 text-center">
+          <h4 class="text-xl font-semibold mb-4">Larga Distancia</h4>
+          <p>Viajes nacionales e internacionales con total confort.</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow p-6 text-center">
+          <h4 class="text-xl font-semibold mb-4">Aeropuertos y Estaciones</h4>
+          <p>Recogidas y traslados puntuales a cualquier terminal.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Aseguradoras -->
+  <section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <h3 class="text-2xl font-bold mb-6">Trabajamos con Aseguradoras</h3>
+      <p class="mb-8">Servicio concertado con <strong>Seguros MAPFRE</strong></p>
+      <div class="flex justify-center">
+        <img src="assets/img/mapfre.png"
+             alt="Logo MAPFRE" class="h-16">
+      </div>
+    </div>
+  </section>
+
+  <!-- Larga distancia -->
+  <section id="larga-distancia" class="py-20 bg-slate-100 fade-section">
+    <div class="max-w-7xl mx-auto px-4">
+      <h3 class="text-3xl font-bold text-center mb-12">Destinos de Larga Distancia</h3>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+        <div class="bg-white p-4 rounded-xl shadow">Francia</div>
+        <div class="bg-white p-4 rounded-xl shadow">Portugal</div>
+        <div class="bg-white p-4 rounded-xl shadow">Andorra</div>
+        <div class="bg-white p-4 rounded-xl shadow">Italia</div>
+        <div class="bg-white p-4 rounded-xl shadow">Alemania</div>
+        <div class="bg-white p-4 rounded-xl shadow">Bélgica</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-20 bg-blue-600 text-white text-center">
+    <h3 class="text-3xl font-bold mb-4">Viaje con Total Confianza</h3>
+    <p class="mb-6">Conductor profesional: Isaac Giménez</p>
+    <a href="#contacto" class="bg-white text-blue-600 px-8 py-3 rounded-xl font-semibold">
+      Contactar Ahora
+    </a>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="py-20 fade-section">
+    <div class="max-w-4xl mx-auto px-4">
+      <h3 class="text-3xl font-bold text-center mb-8">Contacto</h3>
+      <div class="grid md:grid-cols-2 gap-8">
+        <form class="bg-white shadow rounded-2xl p-8 space-y-4"
+              action="https://formsubmit.co/contacto@taxialcoleadecinca.es"
+              method="POST">
+          <h4 class="text-xl font-semibold mb-4">Solicitar Servicio</h4>
+          <input type="text" name="name" required placeholder="Nombre" class="w-full border rounded-lg p-3">
+          <input type="email" name="email" required placeholder="Email" class="w-full border rounded-lg p-3">
+          <input type="tel" name="telefono" placeholder="Teléfono" class="w-full border rounded-lg p-3">
+          <textarea name="mensaje" required placeholder="Indique origen, destino y fecha"
+                    class="w-full border rounded-lg p-3"></textarea>
+          <input type="hidden" name="_captcha" value="false">
+          <button type="submit"
+                  class="w-full bg-blue-600 text-white py-3 rounded-xl font-semibold hover:bg-blue-700">
+            Enviar Solicitud
+          </button>
+        </form>
+
+        <div class="bg-white shadow rounded-2xl p-8">
+          <p class="mb-4"><strong>Empresa:</strong> Taxi Alcolea de Cinca</p>
+          <p class="mb-4"><strong>Propietario:</strong> Isaac Giménez</p>
+          <p class="mb-4"><strong>Ubicación:</strong> Alcolea de Cinca, Huesca</p>
+          <p class="mb-4"><strong>Teléfono:</strong> +34 600 000 000</p>
+          <p><strong>Email:</strong> contacto@taxialcoleadecinca.es</p>
+        </div>
+
+        <div class="rounded-2xl overflow-hidden shadow md:col-span-2">
+          <iframe class="w-full h-[300px]"
+                  src="https://www.google.com/maps?q=Alcolea%20de%20Cinca%20Huesca&output=embed"
+                  loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-white py-6 text-center">
+    <p>© 2026 Taxi Alcolea de Cinca. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- SEO Local Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TaxiService",
+    "name": "Taxi Alcolea de Cinca",
+    "image": "assets/img/taxi-logo.png",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Alcolea de Cinca",
+      "addressRegion": "Huesca",
+      "addressCountry": "ES"
+    },
+    "provider": {
+      "@type": "Person",
+      "name": "Isaac Giménez"
+    },
+    "areaServed": ["España", "Francia", "Portugal", "Andorra", "Italia"],
+    "telephone": "+34600000000"
+  }
+  </script>
+
+  <!-- JS -->
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    const sections = document.querySelectorAll('.fade-section');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('opacity-100', 'translate-y-0');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    sections.forEach(section => {
+      section.classList.add('opacity-0', 'translate-y-6', 'transition', 'duration-700');
+      observer.observe(section);
+    });
+  </script>
+
+</body>
+</html>
